@@ -16,7 +16,7 @@ Apply [Google’s variant rules](https://developers.google.com/search/docs/appea
 Check order acceptance and replenishment for the affected SKU and region. A zero inventory count alone settles neither.
 
 - Temporarily unavailable with orders closed? Keep a useful page, disable that selection for purchase and show `OutOfStock`. [Google’s feed](https://support.google.com/merchants/answer/6324448?hl=en) keeps `out_of_stock`. [Yandex Products](https://yandex.ru/support/merchants/ru/mistakes) asks to exclude unorderable items from its source. Its [Search YML](https://yandex.ru/support/merchants/ru/offers) accepts only `true` when `available` is supplied.
-- Orders still accepted? Google distinguishes an unreleased product (`preorder`) from restocking (`backorder`). Supply `availability_date` and display expected shipment timing.
+- Orders still accepted? Google distinguishes an unreleased product (`preorder`) from restocking (`backorder`). Supply `availability_date` and display expected shipment timing. For delayed shipment verify eligibility in the specific Yandex program separately. Taking an order alone cannot justify declaring `available="true"` or copying Google's feed state.
 - Permanently retired? Remove the offer from merchant feeds. Preserve useful documentation with accurate status. For a removed page, permanently redirect only to an equivalent replacement or [return 404 or 410](https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors). Update affected links and sitemap entries.
 
 Recheck the neighboring SKU and a restock transition. If order policy is unknown, identify the missing catalog decision before changing availability or retiring URLs.

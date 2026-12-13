@@ -12,6 +12,6 @@ Start with the [scope and evidence](../seo-audit/references/decision.md). Fix th
 - Broad rollout? Cover [affected groups and controls](../seo-audit/references/sample.md).
 - Comparing builds, setting a CI gate or watching recovery? Choose [release evidence and stop conditions](references/monitor.md).
 
-Compare the candidate with a working version under equivalent conditions. Keep staging protected. Inspect what will supply the public robots file, headers, host and rendered links. A successful preview behind authentication leaves public delivery unverified.
+Compare equivalent requests. Keep staging protected. Inspect what supplies public robots rules, headers, host and links. Keep candidate captures, pilot responses and full deployment observations distinct even when they share a build.
 
 Give a scoped proceed, hold or unresolved verdict. Identify immediate stop signals, the owner and a tested or proposed way back. After exposure, distinguish delivered changes from [recrawl, selection and traffic](../seo-diagnosis/SKILL.md). Say when to check each again and which result calls for action. A stale report alone is a poor reason to roll back.

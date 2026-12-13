@@ -1,6 +1,6 @@
 # Read search provider evidence
 
-Use this when an index snapshot, traffic change or delivery receipt affects the diagnosis. Prefer an existing export or authorized read connection. Match the exact property, host and URL first. Record period, timezone, filters, aggregation, retrieval time, rows and missing coverage. Redact access details and private queries. Stop on ambiguous ownership, permission failure, exhausted quota or repeated pages. Report partial evidence and the smallest missing check.
+Use this when an index snapshot, traffic change or delivery receipt affects the diagnosis. Prefer an existing export or authorized read connection. Match the exact property, host and URL first. Record period, timezone, filters, aggregation, retrieval time, rows and missing coverage. Redact access details and private queries. Stop on ambiguous ownership, permission failure, exhausted quota or repeated pages. Report partial evidence and the smallest missing check. Pin the last complete export separately. Keep partial rows for diagnosis without letting them replace the comparison baseline.
 
 ## Google Search Console
 
@@ -12,7 +12,7 @@ Compare last crawl and declared versus selected canonical with release time. Ins
 
 ## Yandex Webmaster
 
-Resolve user and host IDs from [v4 resources](https://yandex.ru/dev/webmaster/doc/ru/concepts/getting-started). GET reads recrawl quota, queue or task status. POST to the queue creates work. POST to [query-analytics/list](https://yandex.ru/dev/webmaster/doc/ru/reference/host-query-analytics) reads two weeks of data. Fix query versus URL, placement, device, region and sort. Advance `offset` from zero by records returned, `limit` 1–500, against `count`. Flag changing counts or premature empty pages. Stop on 429. The monitoring threshold is 10,000 calls/hour.
+Resolve user and host IDs from [v4 resources](https://yandex.ru/dev/webmaster/doc/ru/concepts/getting-started). GET reads recrawl quota, queue or task status. POST to the queue creates work. POST to [query-analytics/list](https://yandex.ru/dev/webmaster/doc/ru/reference/host-query-analytics) reads two weeks of data. Fix query versus URL, placement, device, region and sort. Advance `offset` from zero by records returned, `limit` 1–500, against `count`. Flag changing counts or premature empty pages. Stop on 429. The monitoring threshold is 10,000 calls/hour per domain.
 
 ## Bing and IndexNow
 

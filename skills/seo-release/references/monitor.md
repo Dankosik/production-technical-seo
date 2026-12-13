@@ -6,7 +6,7 @@ Choose a few requests that would change the verdict. Record the expected identit
 
 Bind observations to a build, environment, request profile and time. Compare like variants. For a framework upgrade exercise a fresh nested URL as well as a client transition. For a [cache change](../../seo-audit/references/cache.md) compare cold and already populated variants.
 
-In CI fail a required contract on an observed contradiction. Surface missing evidence separately and withhold approval when that gap concerns a critical path. A browser timeout alone cannot prove exclusion. Test a known broken input and a valid control. Avoid live search dependencies in build checks.
+In CI fail a required contract on an observed contradiction. Surface missing evidence separately and withhold approval when that gap concerns a critical path. A browser timeout alone cannot prove exclusion. For a 200 shell missing critical links, compare scripts and data requests against the previous build and a working peer. Test a known broken input and a valid control. Avoid live search dependencies in build checks.
 
 ## During rollout
 

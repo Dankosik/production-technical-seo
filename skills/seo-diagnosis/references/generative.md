@@ -12,7 +12,9 @@ Since [2026-12-09](https://developers.google.com/search/blog/2026/12/search-cons
 
 [Bing AI Performance](https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/) pools Copilot, Bing and selected partners. Grounding queries are sampled. Citation counts cannot establish rank or visits.
 
-Under [legacy rules](https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a), NOARCHIVE excludes content from Copilot grounding. NOCACHE permits URL, title and snippet. [Microsoft's announced transition](https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/) separates AI Training (robots.txt or page) and AI Grounding (page). New preferences apply on crawl from 2027-02-01. For sites using legacy controls on 2026-12-15, verify replacement rules and the temporary Webmaster Tools grounding choice before 2027-03-01. That choice lasts until discovery of page preferences or 2027-09-30 at latest.
+Under [legacy rules](https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a), NOARCHIVE alone excludes content from Copilot grounding. NOCACHE permits URL, title and snippet, including [when both appear](https://blogs.bing.com/webmaster/2023/9/Announcing-new-options-for-webmasters-to-control-usage-of-their-content-in-Bing-Chat/).
+
+[Microsoft's announced transition](https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/) separates AI Training (robots.txt or page) and AI Grounding (page). New preferences apply on crawl from 2027-02-01. For sites relying on legacy controls, verify scope and the deadline of 2027-03-01. Preserving grounding restrictions through the transition requires both page preferences and a temporary Webmaster Tools choice. The latter covers each page until recrawl or 2027-09-30, whichever comes first.
 
 ## OpenAI and Yandex
 
