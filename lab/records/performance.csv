@@ -1,0 +1,5 @@
+synthetic,source,day_utc,path,market,device,impressions,clicks,mean_position,complete
+true,Google training data,2026-10-08,/departments/art/,GB,mobile,20,1,7.0,true
+true,Google training data,2026-10-09,/departments/art/,GB,mobile,12,0,7.5,false
+true,Google training data,2026-10-08,/departments/books/,GB,mobile,80,5,4.0,true
+true,Google training data,2026-10-09,/departments/books/,GB,mobile,27,2,4.1,false
