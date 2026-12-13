@@ -6,4 +6,6 @@ Keep design, audit, diagnosis and review read-only. Edit locally only on an expl
 
 Anchor a claim to the exact variant, source and observation time or revision. Distinguish protocol semantics, a named engine's documented behavior, recommendations, site observations and inferred effects. Check current first-party guidance for that engine when support or interpretation matters. A browser can demonstrate delivery. Search state needs that engine's records.
 
+Open a linked guide when its answer could change the decision. For an evidence gap give the smallest separating check and continue work that does not depend on it. If the task ends at a local comparison, leave any later engine result open.
+
 For independent review use a fresh context with the original goal, fixed candidate and raw evidence. With author history call it self-review. Spend further effort only where it could change the decision.

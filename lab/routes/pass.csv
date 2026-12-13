@@ -1,0 +1,10 @@
+url,status,location,canonical,entity
+https://shop.example/old/ink/,301,/products/ink/,,
+https://shop.example/old/sand/,308,../../products/sand/,,
+https://shop.example/products/ink/,200,,https://shop.example/products/ink/,sku-1
+https://shop.example/products/sand/,200,,https://shop.example/products/sand/,sku-2
+https://shop.example/old/books/,301,/legacy/books/,,
+https://shop.example/legacy/books/,308,../../departments/books/,,
+https://shop.example/departments/books/,200,,https://shop.example/departments/books/,dept-books
+https://shop.example/about/,200,,https://shop.example/about/,about
+https://shop.example/retired/,410,,,
