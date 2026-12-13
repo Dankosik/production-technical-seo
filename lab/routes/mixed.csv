@@ -1,0 +1,7 @@
+url,status,location,canonical,entity
+https://shop.example/old/ink/,301,/products/ink/,,
+https://shop.example/old/sand/,301,/products/ink/,,
+https://shop.example/products/ink/,200,,https://shop.example/products/ink/,sku-1
+https://shop.example/old/books/,301,/legacy/books/,,
+https://shop.example/about/,200,,https://shop.example/,about
+https://shop.example/retired/,410,,,

@@ -1,0 +1,6 @@
+old_url,expected_final_url,expected_status,expected_entity
+https://shop.example/old/ink/,https://shop.example/products/ink/,200,sku-1
+https://shop.example/old/sand/,https://shop.example/products/sand/,200,sku-2
+https://shop.example/old/books/,https://shop.example/departments/books/,200,dept-books
+https://shop.example/about/,https://shop.example/about/,200,about
+https://shop.example/retired/,https://shop.example/retired/,410,

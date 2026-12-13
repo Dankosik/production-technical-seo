@@ -62,9 +62,14 @@ def check():
     require(not missing, f"unreachable files {missing}")
     tasks, criteria = [{x.stem: x for x in (EVALS / group).glob("*.md")}
                        for group in ("tasks", "criteria")]
-    require(tasks.keys() == criteria.keys() == {"01", "02", "03", "04"}, "missing case")
-    first, second = [tasks[i].read_text().splitlines() for i in ("01", "02")]
-    require(sum(a != b for a, b in zip(first, second, strict=True)) == 1, "paired premise")
+    expected = {f"{i:02}" for i in range(1, 41)}
+    for label, files in [("tasks", tasks), ("criteria", criteria)]:
+        require(files.keys() == expected, f"unexpected or missing {label}: {files.keys() ^ expected}")
+    for left in (1, 5, 9, 13, 17, 21, 25, 29, 33, 35):
+        pair = [tasks[f"{i:02}"] for i in (left, left + 1)]
+        first, second = [p.read_text(encoding="utf-8").splitlines() for p in pair]
+        require(len(first) == len(second) and sum(a != b for a, b in zip(first, second)) == 1,
+                f"expected one changed premise between {pair[0].name} and {pair[1].name}")
     print(f"{len(entries)} skills, {len(reachable)-len(entries)} references, "
           f"{len(tasks)} tasks, {sum(map(len, links.values()))} local links, "
           f"{len(external)} HTTPS targets (syntax only)")
