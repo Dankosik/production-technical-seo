@@ -14,6 +14,11 @@ For one URL, supply that URL or a capture, its intended purpose, target market a
 
 ## Use locally
 
+```sh
+git clone https://github.com/Dankosik/production-technical-seo.git
+cd production-technical-seo
+```
+
 Open a fresh Codex session in this checkout. [The discovery directory](.agents/skills) links to [skills](skills). Check that the five names appear, then ask in ordinary language or invoke one directly.
 
 > Use $seo-audit on the supplied responses. Check only whether the public pages expose conflicting indexing instructions. Leave the project unchanged.
@@ -48,3 +53,7 @@ uv run --python 3.13 --with playwright==1.66.0 python lab/capture.py all
 ```
 
 The HTTP suite checks the catalog graph, response policy, redirect and errors. The browser suite compares network responses with post-load DOM. The [package checker](evals/check.py) reads skill metadata, local inline links, reachable references and paired cases. HTTPS targets receive syntax checks only. The [evaluation guide](evals/README.md) separates agent decisions from fixture correctness.
+
+## License
+
+Copyright © 2026 Dankosik. You may use this project under either the [MIT License](LICENSE-MIT) or the [Apache License 2.0](LICENSE-APACHE).
