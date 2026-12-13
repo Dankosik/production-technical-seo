@@ -51,6 +51,10 @@ class Store(TestCase):
                 self.assertIn("/shoes/?page=2", first.links)
                 second = page("/shoes/?page=2")
                 self.assertEqual(second.canonicals, [origin + "/shoes/?page=2"])
+                for query in ("page=2&utm_source=mail", "utm_source=mail&page=2"):
+                    mixed = page("/shoes/?" + query)
+                    self.assertEqual(mixed.canonicals, second.canonicals)
+                    self.assertEqual(mixed.links, second.links)
                 self.assertIn("/products/3/", second.links)
                 for path in ["/", "/shoes/", "/shoes/black/", "/shoes/?utm_source=mail"]:
                     self.assertNotIn("/products/3/", page(path).links)

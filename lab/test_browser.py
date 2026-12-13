@@ -50,6 +50,7 @@ class Browser(unittest.TestCase):
                 second = dom("/shoes/?page=2")
                 self.assertEqual(second["canonical"], origin + "/shoes/?page=2")
                 self.assertIn(origin + "/products/3/", second["links"])
+                self.assertEqual(second, dom("/shoes/?page=2&utm_source=mail"))
                 self.assertIn("Trail", dom("/products/3/")["main"])
 
 

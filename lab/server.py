@@ -4,7 +4,7 @@ from contextlib import contextmanager
 from html import escape
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from threading import Thread
-from urllib.parse import urlsplit
+from urllib.parse import parse_qsl, urlsplit
 
 
 CATEGORIES = {
@@ -31,7 +31,9 @@ def document(origin, path, title, body, script=""):
 
 def render(origin, target, display_only, patched):
     url = urlsplit(target)
-    path, query = url.path, url.query
+    path = url.path
+    query = [(key, value) for key, value in parse_qsl(url.query, keep_blank_values=True)
+             if key != "utm_source"]
     if path == "/robots.txt":
         return 200, {}, "User-agent: *\nDisallow: /compare/\n"
     if path == "/old/books/":
@@ -58,10 +60,10 @@ window.addEventListener("DOMContentLoaded", () => {
         )
     if path == "/compare/":
         return 200, {"X-Robots-Tag": "noindex"}, document(origin, path, "Compare", "")
-    if path == "/shoes/" and query == "page=2":
+    if path == "/shoes/" and query == [("page", "2")]:
         body = '<a href="/products/3/">Trail</a><a href="/shoes/">First page</a>'
-        return 200, {}, document(origin, target, "Shoes", body)
-    if path in ("/shoes/", "/shoes/black/") and query in ("", "utm_source=mail"):
+        return 200, {}, document(origin, path + "?page=2", "Shoes", body)
+    if path in ("/shoes/", "/shoes/black/") and not query:
         black = path == "/shoes/black/"
         distinct = black and not display_only
         body = '<a href="/products/1/">Ink</a>'
@@ -76,7 +78,7 @@ window.addEventListener("DOMContentLoaded", () => {
     for number, name in enumerate(("Ink", "Sand", "Trail"), start=1):
         if path == f"/products/{number}/":
             return 200, {}, document(origin, path, name, "<p>Available</p>")
-    return 404, {}, document(origin, path, "Not found", "")
+    return 404, {}, "<!doctype html><title>Not found</title><main>Not found</main>"
 
 
 def server(port=0, display_only=False, patched=False):
