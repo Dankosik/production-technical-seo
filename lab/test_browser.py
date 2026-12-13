@@ -1,7 +1,7 @@
 """Run in Chromium. A browser cannot report the state of a search index."""
 import unittest
 from playwright.sync_api import sync_playwright
-from capture import observe
+from capture import capture, observe
 from server import running
 
 
@@ -29,6 +29,12 @@ class Browser(unittest.TestCase):
                     restricted = section == "draft" or (section != "books" and not patched)
                     self.assertEqual(data["x_robots_tag"], ["noindex"] if restricted else [])
                     self.assertIn(section.title(), data["dom"]["main"])
+
+    def test_teaching_capture(self):
+        data = capture(self.browser, "time")
+        self.assertIn("Disallow: /compare/", data["robots.txt"])
+        self.assertEqual(data["pages"][0]["x_robots_tag"], [])
+        self.assertIn("2026-10-08T09:30Z", data["synthetic_csv"]["inspection.csv"])
 
     def test_catalog(self):
         for display in (False, True):

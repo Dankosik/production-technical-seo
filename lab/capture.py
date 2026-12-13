@@ -26,7 +26,7 @@ def observe(browser, origin, path):
             "dom": page.evaluate("""() => ({
                 robots: Array.from(document.querySelectorAll('meta[name=robots]'), m => m.content),
                 canonical: document.querySelector('link[rel=canonical]')?.href,
-                main: document.querySelector('main').innerText,
+                main: document.querySelector('main')?.innerText,
                 links: Array.from(document.links, a => a.href)
             })"""),
         }
