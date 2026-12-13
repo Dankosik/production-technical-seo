@@ -5,10 +5,13 @@ description: Implement an explicitly requested local technical SEO fix in routin
 
 # Which producer can fix this once?
 
-Start with the [scope and evidence](../seo-audit/references/decision.md). Reproduce the mismatch on a concrete URL. Derive the expected response independently of the current code. Use the relevant [audit comparison](../seo-audit/SKILL.md) if the first divergence is unclear.
+Start with [scope and evidence](../seo-audit/references/decision.md). Reproduce the mismatch on a concrete URL. Derive the expected response independently of current code. Use the relevant [audit comparison](../seo-audit/SKILL.md) if the first divergence is unclear.
 
-Follow that output back through configuration and callers. Check which neighboring routes share the rule and where the opposite behavior is intentional. Change the narrowest owner that can express the distinction. Regenerate derived artifacts through the project's process. Leave unrelated routes and working UI behavior intact.
+Find the producer and its callers. Which neighboring routes share the rule? Where is the opposite behavior intentional? Change the narrowest owner that can express the distinction. Regenerate derived artifacts through the project's process.
 
-Run the project checks and repeat the failing observation on actual local responses. Compare affected templates with a working peer and any intentional exclusion. For client changes exercise fresh entry and navigation. Choose a regression check that would fail on the original behavior.
+- Framework or edge? Separate [rendering](../seo-audit/references/render.md) from [cached delivery](../seo-audit/references/cache.md). Verify installed versions and use supported extension points.
+- Multiple outputs? Trace a record through affected links, [maps](../seo-design/references/sitemaps.md) and [entity data](../seo-audit/references/structured.md).
 
-Report the change, before and after evidence, retained behavior and any layer you could not exercise. If the fault belongs to an unavailable upstream, give the evidence and required upstream change. Avoid compensating in unrelated code. For rollout questions use [release review](../seo-release/SKILL.md).
+Run project checks. Repeat the failing observation on actual local responses, a working peer and any intentional exclusion. For client changes exercise fresh entry and navigation. Choose a test that would catch the original failure.
+
+Report the change, before and after evidence and retained behavior. If an upstream is unavailable, identify the necessary check there. Avoid compensating in unrelated code. For rollout use [release review](../seo-release/SKILL.md).
