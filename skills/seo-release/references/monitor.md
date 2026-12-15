@@ -12,8 +12,4 @@ In CI fail a required contract on an observed contradiction. Surface missing evi
 
 Watch the exposed cohort against the previous version and a matched control. A site average can hide a lost market. Stop expansion on a confirmed critical route failure, wrong entity or leaked staging rule. Keep the affected paths and rollback owner explicit. If cache or redirects outlive the release, rehearse the return from both already distributed and original addresses before calling rollback safe.
 
-## After release
-
-Distinguish verified delivery, [crawler visits](../../seo-diagnosis/references/crawl.md), [processed state](../../seo-diagnosis/references/records.md) and [traffic windows](../../seo-diagnosis/references/traffic.md). At each stage state the observation that changes the verdict. Check for stale or incomplete collection before interpreting zeroes.
-
-For requested recurring monitoring identify the source, denominator, cadence, comparison period, owner and stop condition. Tie each alert to a safe next action. Use agreed thresholds and separate a missing feed from a measured drop. A plan alone grants no permission to schedule jobs or send alerts.
+For crawl, indexing, traffic or recurring alerts after exposure, use [post-release evidence](after-release.md).
