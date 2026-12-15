@@ -1,0 +1,5 @@
+# Documents
+
+Test the file itself for extractable text and supported format. [Googlebot for Search](https://developers.google.com/search/docs/crawling-indexing/googlebot) fetches the first 64 MB of PDFs and 2 MB of other supported files, uncompressed. Media crawlers can differ. [Yandex](https://yandex.ru/support/webmaster/ru/robot-workings/documents-indexing) specifies 10 MB for listed documents. It indexes only the first three pages of image-only PDFs and excludes text inside images. Consider verified OCR.
+
+For equivalent copies check an absolute canonical HTTP Link on the duplicate ([Google web results](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls), [Yandex same domain](https://yandex.ru/support/webmaster/ru/robot-workings/canonical)). For public file exclusion check [X-Robots-Tag noindex](https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag) on a crawlable response. Private files need access controls. Attribute defects to the failing layer and distinguish a corrected response from observed indexing or impressions.

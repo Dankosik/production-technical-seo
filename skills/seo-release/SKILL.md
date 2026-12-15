@@ -10,7 +10,8 @@ Start with the [scope and evidence](../seo-audit/references/decision.md). Fix th
 - Changed destinations or unavailable products? Check the [old-to-new mapping](references/move.md).
 - Changed routing, templates or cache? Compare [rendering](../seo-audit/references/render.md), [cache behavior](../seo-audit/references/cache.md) or [access](../seo-audit/references/access.md).
 - Broad rollout? Cover [affected groups and controls](../seo-audit/references/sample.md).
-- Comparing builds, setting a CI gate or watching recovery? Choose [release evidence and stop conditions](references/monitor.md).
+- Comparing builds or controlling rollout? Check [release evidence and stop conditions](references/monitor.md).
+- Verifying search recovery or planning alerts? Check [post-release evidence](references/after-release.md).
 
 Compare equivalent requests. Keep staging protected. Inspect what supplies public robots rules, headers, host and links. Keep candidate captures, pilot responses and full deployment observations distinct even when they share a build.
 
