@@ -13,6 +13,6 @@ Start with the [scope and evidence](../seo-audit/references/decision.md). Fix th
 - Comparing builds or controlling rollout? Check [release evidence and stop conditions](references/monitor.md).
 - Verifying search recovery or planning alerts? Check [post-release evidence](references/after-release.md).
 
-Compare equivalent requests. Keep staging protected. Inspect what supplies public robots rules, headers, host and links. Keep candidate captures, pilot responses and full deployment observations distinct even when they share a build.
+Compare equivalent requests. Keep staging protected. Inspect what supplies public robots rules, headers, host and links. A successful capture can be mistaken for proof of rollout. Keep the build, request variant and exposed audience with each observation so a reviewer can distinguish a candidate, a pilot and a full deployment.
 
 Give a scoped proceed, hold or unresolved verdict. Identify immediate stop signals, the owner and a tested or proposed way back. After exposure, distinguish delivered changes from [recrawl, selection and traffic](../seo-diagnosis/SKILL.md). Say when to check each again and which result calls for action. A stale report alone is a poor reason to roll back.
